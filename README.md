@@ -173,6 +173,8 @@ Fine-tune your content to resonate with search algorithms and your audience alik
  
 - [FirstSearch](https://firstsearch.ai/) - Done-for-you SEO articles for your website — 30 finished posts/month delivered to your CMS via webhook ($99).
 
+- [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) - Free browser check that estimates how much of an English text (50+ words) reads as AI-written, with per-segment scores. The result is a probabilistic estimate, not proof. API and MCP access are also available.
+
 ## Rank Tracking
 
 Monitor your website's position in search results and gauge your SEO strategies' effectiveness.
