@@ -196,6 +196,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
+- [Marmalade](https://github.com/AlexjComeau/marmalade) - Open-source, local-first AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Google AI Mode, AI Overviews, Copilot and Claude the questions buyers ask, records which brands each answer names and cites, and writes a ranked plan of fixes. Includes a free AI crawler site check.
 
 ## Technical SEO
 
