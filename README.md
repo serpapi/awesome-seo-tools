@@ -110,6 +110,8 @@ Uncover high-potential keywords to target and captivate your audience.
 - [AnswerThePublic](https://answerthepublic.com/) - AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.
 
 - [Keywordideas.xyz](https://keywordideas.xyz/) - Get keyword suggestions based on a URL or example keyword from real Google search data.
+
+- [Google Trends Explore](https://rapidapi.com/librevlad/api/google-trends-explore) - Unofficial API that returns Google Trends interest over time, interest by region and related queries as JSON (free plan on RapidAPI).
   
 ## Backlink Analysis
 
