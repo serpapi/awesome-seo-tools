@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Fenn.sh](https://fenn.sh) - Asks ChatGPT, Claude, Gemini, Perplexity and Grok the questions your customers ask, shows which brands each one recommends, and drafts the content and site fixes that close the gaps. Paid plans from $29/month.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
