@@ -316,6 +316,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Migration Gate Free](https://github.com/vicatnight/migration-gate-free) - Browser-local CSV redirect-map checks for chains, cycles, conflicting sources, and supplied crawl evidence. Free up to 25 redirect rows; no live crawling.
 
 ## Social Media & Open Graph
 
