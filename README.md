@@ -171,6 +171,9 @@ Fine-tune your content to resonate with search algorithms and your audience alik
 
 - [TuxSEO](https://tuxseo.com/) - Fully automated, SEO optimized, blog creation for your business.  
  
+- [CitedBy](https://citedby.eu/?utm_source=github-awesome-seo-tools&utm_medium=directory) - Free AI-crawler, llms.txt and page checks for AI search readiness, with the fix for every issue found; MCP server included.
+
+
 - [FirstSearch](https://firstsearch.ai/) - Done-for-you SEO articles for your website — 30 finished posts/month delivered to your CMS via webhook ($99).
 
 ## Rank Tracking
