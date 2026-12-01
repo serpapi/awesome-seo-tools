@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [ALink Tools](https://tools.alinkgram.com/?cat=webmaster#all-tools) - Free browser-based webmaster checks including on-page SEO, redirects and SSL. No account required.
+
 
 ## Social Media & Open Graph
 
