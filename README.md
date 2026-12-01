@@ -85,6 +85,8 @@ From keyword research to link analysis, these tools are the Swiss army knives of
 - [SearchAtlas](https://searchatlas.com/) - AI-powered SEO platform with an [MCP server](https://github.com/Search-Atlas-Group/searchatlas-mcp-server) that exposes 16 tools for 
   keyword research, site auditing, content optimization, backlink analysis, PPC management, and LLM brand visibility monitoring directly inside AI assistants.
 
+- [Conqueror](https://conquerorapp.com/) - SEO app with an AI agent: keyword research, SERP and backlink data, site audits, rank tracking, Search Console insights and AI search visibility, available over MCP, CLI and REST API.
+
 ## Keyword Research
 
 Uncover high-potential keywords to target and captivate your audience.
