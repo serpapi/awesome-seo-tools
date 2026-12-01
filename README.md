@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Evergreen](https://www.evergreensite.com/) - Website intelligence platform that crawls any site to build a visual sitemap, audit technical SEO and content health, track Core Web Vitals, and correlate GA4 + Search Console data. Includes a remote MCP server for Claude and Cursor. Free plan available.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
