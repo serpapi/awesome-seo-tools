@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [llms.txt Checker](https://lopebase.com/tools/llms-txt-checker) - Free llms.txt validator: test a live file or paste one, see each error by line with its fix.
+
 
 ## Social Media & Open Graph
 
