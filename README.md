@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [RankCLI](https://rankcli.dev) - Developer-first technical SEO CLI, MCP server, and GEO visibility platform. Runs 280+ deterministic checks + live AI-crawler edge probes (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`), web-grounded 4-engine GEO Visibility & Citation Evidence Reports, GitHub auto-fix PRs, and white-label agency monitoring.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
