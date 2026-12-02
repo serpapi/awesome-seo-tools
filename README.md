@@ -196,6 +196,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
+- [Craft Score](https://rowanhexen.com/store/craft.html) - Free 0-100 audit of any public site on six checks: semantics, alt text, metadata, page weight, content and machine-readability (robots, sitemap, llms.txt). Published rubric, JSON API, MIT-licensed source.
 
 ## Technical SEO
 
