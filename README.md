@@ -330,6 +330,7 @@ Tools for optimizing how your content appears when shared on social platforms.
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
 
 - [GTmetrix](https://gtmetrix.com/) - Analyzes site speed and provides performance insights.
+- [MyOnlineImages Web Performance Kit](https://myonlineimages.top/collections/web-performance-image-kit/) - Free, browser-local WebP/AVIF/MozJPEG/OptiPNG image compressors and SVG optimizers for faster Core Web Vitals (LCP) with zero file uploads.
 
 - [Pingdom](https://tools.pingdom.com/) - Tests website load time and gives performance analysis.
 
