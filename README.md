@@ -262,6 +262,7 @@ Boost your local presence and connect with audiences in your community.
 - [Grid My Business](https://gridmybusiness.com/) - The quickest way to discover your local visibility.
 
 - [Moz Local](https://moz.com/products/local) - Maximize your online visibility with Moz's powerful local SEO and reputation management tool.
+- [LocalRadar](https://trylocalradar.com/) - Google Maps grid rank checker: a 5×5 map of a listing's rank for one keyword, with top-3 coverage and competitors ahead.
 
 ## SEO Analytics
 
