@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [embisto](https://github.com/pantafive/embisto) - Open source, self-hosted link preview service. Shows the card a page gets when shared, from its Open Graph, Twitter Card, oEmbed and JSON-LD tags, with a debug page that shows how each card was made.
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
