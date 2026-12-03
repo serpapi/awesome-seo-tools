@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [Open Backlink Audit](https://github.com/Specstreamai/open-backlink-audit) - Free, MIT licensed backlink audit for Claude Code or the command line: domain authority, the referring domains your competitors have and you lack, and anchor text spam checks, on a 223.9M domain link graph. No API key.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
