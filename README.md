@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Albright Labs AI Visibility Check](https://albrightlabs.com/audits/ai-visibility) - Free check of what AI assistants say about a business.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
@@ -248,6 +250,8 @@ Ensure your website's foundation is solid for search engines and user experience
 - [geo-lint](https://github.com/IJONIS/geo-lint) - First open-source linter for Generative Engine Optimization (GEO). 92 rules for AI search visibility including structured data, citation density, and answer-ready formatting. Agent-first JSON output for automated lint-fix loops.
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
+
+- [Albright Labs Site Audit](https://albrightlabs.com/audits/site-audit) - Free automated website audit across 10 areas, including SEO, performance, security, accessibility and crawlability. No signup; the full page-by-page report is an optional paid unlock.
 
 ## Local SEO
 
@@ -315,6 +319,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+
+- [Albright Labs Schema Checker](https://albrightlabs.com/audits/schema-checker) - Free structured data checker for any page.
 
 
 ## Social Media & Open Graph
