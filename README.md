@@ -85,6 +85,8 @@ From keyword research to link analysis, these tools are the Swiss army knives of
 - [SearchAtlas](https://searchatlas.com/) - AI-powered SEO platform with an [MCP server](https://github.com/Search-Atlas-Group/searchatlas-mcp-server) that exposes 16 tools for 
   keyword research, site auditing, content optimization, backlink analysis, PPC management, and LLM brand visibility monitoring directly inside AI assistants.
 
+- [SEOpen](https://getseopen.com/?utm_source=awesome-seo-tools) - Open source SEO platform (AGPL-3.0) with daily rank tracking, site audits, keyword research, backlinks, Local SEO and AI visibility, plus an MCP server so Claude Code can use the data.
+
 ## Keyword Research
 
 Uncover high-potential keywords to target and captivate your audience.
