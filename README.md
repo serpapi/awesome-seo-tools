@@ -189,6 +189,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [That's Rank!](https://www.thatisrank.com/) - That's Rank! helps you know and track instantly where your website ranks on Google for every keyword.
 
+- [MrKeyword](https://mrkeyword.io/) - Rank tracking from your own Google Search Console and Bing Webmaster data, keyword research with Google Keyword Planner volumes, site audits and an MCP server for AI assistants. Free plan available.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## GEO / AI Visibility
