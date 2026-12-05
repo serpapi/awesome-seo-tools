@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [gsc-gap-audit](https://github.com/hrshitkunwar-tech/gsc-gap-audit) - Open source CLI that reads a Google Search Console export and lists cannibalised queries, striking-distance queries and topics no page covers. No credentials or API access needed; Python standard library only.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
