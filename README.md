@@ -324,6 +324,7 @@ Tools for optimizing how your content appears when shared on social platforms.
 - [ShotOG](https://github.com/nicepkg/shotog) - Open source, edge-native OG image generation API (~50ms) to boost social media click-through rates and improve content visibility.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
+- [500Toolbox](https://www.500toolbox.com/tools/web/open-graph-generator) - Free Open Graph tag generator, with related free marketing utilities including a [UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) and meta tag tools.
 
 ## Miscellaneous Tools
 
