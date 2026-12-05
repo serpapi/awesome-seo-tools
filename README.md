@@ -233,6 +233,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [Python SEO Analyzer](https://github.com/sethblack/python-seo-analyzer) - SEO tool that analyzes the structure of a site, crawls the site, counts words in the body of the site, and warns of any technical SEO issues.
 
+- [SEO Oracle by GrowthVector.io](https://growthvector.io/tools/seo-auditor) - Free technical SEO crawler that audits up to 250 pages and reports indexing, canonical, broken-link, structured data, and AI crawler readiness issues.
+
 - IncRev JavaScript Crawler https://github.com/VesterlundCoder/SEO-JavaScript-Crawler-IncRev Most Crawlers don't render JavaScript, but his one does. Whether you're auditing a React, Vue, or Angular site — this is the tool your stack has been missing.
 
 - [Server-side Rendering (SSR) Checker](https://www.crawlably.com/ssr-checker/) - Check any URL for SSR (Server-side rendering) by visually comparing server-side rendered version of a page with regular version.
