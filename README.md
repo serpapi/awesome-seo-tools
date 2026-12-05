@@ -335,7 +335,7 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
-- [leak-atlas](https://blackcat-seo.github.io/leak-atlas/) - Searchable map of 69 Google Content Warehouse leak attributes, each verified against the v0.4.0 docs, with a 25-point audit checklist.
+- [leak-atlas](https://blackcat-seo.github.io/leak-atlas/) - Searchable map of 71 Google Content Warehouse leak attributes, each verified against the v0.4.0 docs, with a 25-point audit checklist.
 
 Happy optimizing! 🚀
 
