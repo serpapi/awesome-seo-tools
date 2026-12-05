@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [WordPress robots.txt Generator](https://odiethemes.com/tools/wordpress-robots-txt-generator/) - Free browser tool that builds a WordPress robots.txt: the standard admin rules, an optional block on internal search results, the sitemap line, and a toggle for each AI crawler grouped by what it does (model training vs AI search). No signup.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
