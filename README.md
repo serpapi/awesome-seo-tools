@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Plainprobe Bulk URL Status Checker](https://apify.com/plainprobe/bulk-url-status-checker) - Checks thousands of URLs in one run and returns HTTP status, broken/ok verdict, full redirect chain and final URL as JSON. Paid per URL checked, runs on Apify.
+
 
 ## Social Media & Open Graph
 
