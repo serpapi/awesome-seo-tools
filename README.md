@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Wayback Machine Scraper](https://apify.com/andreaajohansen/internet-archive-wayback) - Lists every Wayback Machine snapshot of a URL or domain (date, status, MIME type, archive link) via the official CDX API, and can search archive.org.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
