@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [XYUtil SEO & Webmaster Tools](https://www.xyutil.com/seo-tools/en/) - 49 free client-side technical SEO utilities running locally in your browser (canonical/hreflang/robots.txt/sitemap/schema/Open Graph generators, heading outline, bulk title & meta tag auditors). No signup required.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
