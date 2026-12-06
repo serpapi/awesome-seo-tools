@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [linkpeek](https://github.com/thegruber/linkpeek) - Open source TypeScript library that reads a page's Open Graph, Twitter Card, JSON-LD and oEmbed tags, so you can check how a URL will unfurl when it's shared.
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
