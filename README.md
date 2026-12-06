@@ -263,6 +263,8 @@ Boost your local presence and connect with audiences in your community.
 
 - [Moz Local](https://moz.com/products/local) - Maximize your online visibility with Moz's powerful local SEO and reputation management tool.
 
+- [Chadix](https://chadix.ai) - Local SEO and AI search visibility platform with Google Maps 61-pin grid audits, multi-engine AI citation tracking, and an open-source MCP server.
+
 ## SEO Analytics
 
 - [Google Search Console](https://search.google.com/search-console/about) - Search Console tools and reports help you measure your site's Search traffic and performance, fix issues, and make your site shine in Google Search results
