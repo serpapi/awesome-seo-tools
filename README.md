@@ -189,6 +189,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [That's Rank!](https://www.thatisrank.com/) - That's Rank! helps you know and track instantly where your website ranks on Google for every keyword.
 
+- [PeekRank](https://peekrank.io/) - Google rank tracking in 36 countries, each in its own language, with the last 12 months of positions loaded the day you add a keyword. Also keyword research, backlinks and AI visibility. Free plan with $1 of data a month, then pay as you go.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## GEO / AI Visibility
