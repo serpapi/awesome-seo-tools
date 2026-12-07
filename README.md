@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [Kling AI](https://kling.ai/) - AI image and video generation studio with open-source [agent skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) for creating 4K Open Graph visuals, SERP explainer videos, and social previews.
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
