@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Bazaar SEO & GEO](https://github.com/pjrpjr/bazaar-seo-geo) - Open-source, zero-dependency MCP server & CLI for multi-source SERP waterfalls, technical AI-visibility audits (`robots.txt`, `llms.txt`, JSON-LD), and static `/compare/*` GEO page compilation (published on Official MCP Registry as `io.github.pjrpjr/bazaar-seo-geo`).
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
