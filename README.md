@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [OctoCheck](https://octocheck.ai) - Free Chrome extension that checks whether ChatGPT, Perplexity and Google AI Overviews can read, trust and cite a page: AI crawler access, llms.txt, structured data and content signals, with a score and fixes. Free guides in the [GEO library](https://octocheck.ai/learn/).
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
