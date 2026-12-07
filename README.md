@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [search.tools](https://search.tools/) - Free directory of open-source SEO and AI-search tools, from crawlers and rank trackers to GEO checkers, SEO MCP servers and agent skills, each linked to its repo.
+
 Happy optimizing! 🚀
 
 ## Information
