@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency, MIT-licensed CLI and agent skill for white-hat backlink discovery, anchor-text risk auditing, and live link verification.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
