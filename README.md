@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [WebDoctor](https://webdoctortools.vercel.app/) - Free XML sitemap validator, robots.txt tester, redirect chain, hreflang, meta tag and structured data checkers, plus an AI readiness score and llms.txt generator. No sign-up.
+
 
 ## Social Media & Open Graph
 
