@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [StructMint PageSpeed & Lighthouse Bulk Auditor](https://apify.com/structmint/pagespeed-lighthouse-cwv-auditor) - Bulk Google PageSpeed Insights, Mobile & Desktop Core Web Vitals (LCP, CLS, INP, TBT), CrUX field data, XML sitemap auditing, and regression tracking over REST API, n8n, or MCP (`https://github.com/stqnbapxao-source/structmint-b2b-automation-kit`).
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
