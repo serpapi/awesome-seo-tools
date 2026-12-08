@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [SERP AI](https://neocortexai.in/serp-ai) - Google Search SEO analyzer, content gap checker, and daily keyword rank tracker for [Chrome](https://chromewebstore.google.com/detail/mcfkledjkojknnjnbfchciinbplkjdhb) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/serp-ai-google-search-seo/).
+
   
 ## Validator / Checker
 
