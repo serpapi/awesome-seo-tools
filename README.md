@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Typescriptz](https://typescriptz.com/) - Free live website SEO and Google Search diagnostics including a 580px title checker, crawled-not-indexed debugger, Google Site Name checker, and data-nosnippet audit.
+
 
 ## Social Media & Open Graph
 
