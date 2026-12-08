@@ -195,7 +195,11 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
-- [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
+- [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM 
+
+- [llms.txt Generator & Checker](https://apify.com/ausbizstack/llms-txt-generator) - Bulk llms.txt generator and checker with a GPTBot, ClaudeBot and PerplexityBot access check and a GEO score per domain.
+
+- [Agent-Readiness Auditor](https://apify.com/ausbizstack/agent-readiness-bulk-auditor) - Scores how readable a site is to AI agents (poppy.json, llms.txt, MCP, A2A card, OpenAPI discovery) and writes fix files.knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
 ## Technical SEO
 
@@ -247,7 +251,9 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [geo-lint](https://github.com/IJONIS/geo-lint) - First open-source linter for Generative Engine Optimization (GEO). 92 rules for AI search visibility including structured data, citation density, and answer-ready formatting. Agent-first JSON output for automated lint-fix loops.
 
-- [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
+- [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent 
+
+- [Bulk Lighthouse & PageSpeed Audit](https://apify.com/ausbizstack/lighthouse-pagespeed-audit) - Run Lighthouse on hundreds of URLs and get Core Web Vitals pass/fail plus ranked fixes per page, via API.experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
 ## Local SEO
 
