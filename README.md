@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [SensAI GSC](https://sensai.io/gsc/) - Free, MIT-licensed MCP server and CLI for read-only access to Google Search Console: list properties, query performance, export CSV, check sitemaps and inspect URLs.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
