@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [On-Page SEO Audit for URL lists](https://apify.com/veridian-software/seo-page-audit) - Checks a list of URLs once each and returns one row per page: title, meta description, canonical, robots, headings, image alt text, hreflang, Open Graph and JSON-LD types, with the problems found. Paid per page.
+
 
 ## Social Media & Open Graph
 
