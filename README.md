@@ -289,6 +289,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [META SEO inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en) - Easily inspect the meta data found inside web pages, find issues and get advice to fix them.
 
+- [SERP AI](https://neocortexai.in/serp-ai) - AI-powered Chrome extension for Google SERP analysis, keyword research, and SEO/AEO insights.
+
 - [Similarweb](https://chrome.google.com/webstore/detail/similarweb-traffic-rank-w/hoklmmgfnpapgjgcpechhaamimifchmp?hl=en) - Instant website analysis, including site rank, site traffic, sources and geography.
 
 - [MST SERP Counter](https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn) - SERP Counter gives accurate search results of a searched keyword. We can see the position, result, and rank.
