@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [AI Citation Readiness Checker](https://faisalshah.in/tools/ai-citation-readiness-checker/) - Free, browser-based. Checks a page and its robots.txt for the traits that let AI search tools read and quote it: crawler access, answer-first structure, sourced facts, headings and dates. No login.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
@@ -315,6 +317,10 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+
+- [Schema Markup Checker](https://faisalshah.in/tools/entity-attribute-completeness-checker/) - Free, browser-based. Checks JSON-LD against Google's required and recommended properties and flags inconsistencies between entities on the page. No login.
+
+- [llms.txt Validator](https://faisalshah.in/tools/llms-txt-structure-validator/) - Free, browser-based. Checks an llms.txt or llms-full.txt file against the format, lists errors by line and offers a repaired version. No login.
 
 
 ## Social Media & Open Graph
