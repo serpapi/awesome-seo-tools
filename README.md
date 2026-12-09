@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [knowledge.how llms.txt Generator & Validator](https://knowledge.how/tools/llms-txt-generator) - Free client-side generator and 100-point spec validator for llmstxt.org files, AI crawler robots.txt rules, and lightweight SVG verification badges.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
