@@ -317,6 +317,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
 
+
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - Open-source Python CLI (standard library only, MIT) that audits a site's robots.txt, sitemap.xml and llms.txt AI-crawler readiness in one command.
 ## Social Media & Open Graph
 
 Tools for optimizing how your content appears when shared on social platforms.
