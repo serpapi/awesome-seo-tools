@@ -268,6 +268,7 @@ Boost your local presence and connect with audiences in your community.
 - [Google Search Console](https://search.google.com/search-console/about) - Search Console tools and reports help you measure your site's Search traffic and performance, fix issues, and make your site shine in Google Search results
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
+- [A7s](https://a7s.ai/) - Web & AI analytics platform combining Google Search Console 16-month history with 4 automated SEO opportunity radars (striking distance, AI Overview CTR drops, content decay, cannibalization), AI crawler tracking, AEO audits, and a 41-tool MCP server (generous free tier).
 
 ## SEO Browser Extensions
 
