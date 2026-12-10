@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [LLM Visibility Lens](https://llmvisibilitylens.com/) - AI visibility tracker for local businesses and agencies. Asks real buying questions in ChatGPT, Gemini, Perplexity, Google AI Mode and AI Overviews, keeps every answer and cited source, and reports how often a business is named with a margin of error. Free plan, paid from $29/month.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
