@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [linkOreach](https://www.linkoreach.ai/) - AI link building platform. Linkzy, its agent, finds prospects with verified emails, writes personalised pitches, sends follow-ups and flags replies.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
