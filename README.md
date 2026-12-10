@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [Linkova](https://linkova.com/) - Link building marketplace with 225,000+ publishers, live prices and the market median beside every listing, plus LinkRadar for competitor link gaps.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
