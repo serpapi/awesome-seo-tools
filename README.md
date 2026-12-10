@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [AI Referrer List](https://github.com/bediseopro/ai-referrer-list) - Free, open-source (MIT) list of AI assistant referrer hostnames (ChatGPT, Perplexity, Gemini, Claude, Copilot and more) with a ready-made GA4 custom channel regex, GTM variable, Looker Studio formula, BigQuery query and JavaScript/Python classifiers.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
