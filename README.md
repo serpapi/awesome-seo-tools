@@ -196,7 +196,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
-- [AgentCake](https://github.com/tartini-ai/agent-traffic-analytics) - AI agent traffic analysis for websites. Open-source and self-hosted; shows which visits come from AI agents (such as Claude in Chrome or ChatGPT) and replays each session.
+- [AgentCake](https://github.com/tartini-ai/agent-traffic-analytics) - A self-hosted AI agent traffic analytics platform. It records each visit as a session replay.
 
 ## Technical SEO
 
