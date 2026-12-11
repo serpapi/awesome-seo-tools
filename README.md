@@ -315,7 +315,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
-- [Redirect Ledger](https://developer-release-checks.peakedart9.chatgpt.site/#redirect) - Checks a Shopify redirect CSV for conflicting destinations and self-loops before import.
+- [Redirect Ledger](https://github.com/vova12345678910/redirect-ledger-shopify-csv-preflight) - Flag conflicting source paths and self-redirects in Shopify CSV imports without crawling a store.
 
 
 ## Social Media & Open Graph
