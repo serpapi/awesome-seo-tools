@@ -325,8 +325,9 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
-## Miscellaneous Tools
+- [500Toolbox SEO Tools](https://www.500toolbox.com/tools/web/open-graph-generator) - Free browser tools for Open Graph tags, meta tags, UTM links, sitemaps and robots.txt checks, with no signup for most tools.
 
+## Miscellaneous Tools
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
 
 - [GTmetrix](https://gtmetrix.com/) - Analyzes site speed and provides performance insights.
