@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [ZeusAI AI-Readiness & /llms.txt Suite](https://zeusai.pro/tools/ai-readiness-audit) - Free 12-point GEO/AI visibility & security audit (`/llms.txt`, AI crawler `robots.txt`, Schema.org JSON-LD, HSTS/CSP), instant `/llms.txt` generator, 73+ site Global AI-Readiness World Index, zero-install CLI (`curl -sL https://zeusai.pro/cli | node - domain.com`), and 27 live remote MCP tools.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
