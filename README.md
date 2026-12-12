@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [AI Crawler Check](https://github.com/NeuraCue/ai-crawler-check) - Open-source CLI and GitHub Action that checks which AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Googlebot and others) a site's robots.txt and firewall let in, and whether it has an llms.txt. Can fail a CI run when a search crawler is blocked.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
