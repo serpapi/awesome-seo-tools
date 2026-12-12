@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Wren GEO](https://wrengeo.com) - ChatGPT visibility workflow and free AI crawler checker (`OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`) plus `llms.txt` generator. Discovers narrow buyer questions where ChatGPT cites weak pages and drafts a publishable page after each scheduled check.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
