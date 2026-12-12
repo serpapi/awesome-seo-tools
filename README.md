@@ -197,6 +197,10 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [money-llms-txt-actor](https://github.com/mheci/money-llms-txt-actor) - Zero-dependency Node.js CLI, GitHub Action & Apify Actor for AI-agent readiness audits (0–100) and `llms.txt` / `llms-full.txt` generation.
+
+- [money-sitemap-seo-actor](https://github.com/mheci/money-sitemap-seo-actor) - Zero-dependency technical SEO, `sitemap.xml`, canonical, duplicate-content & broken-link auditor.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
