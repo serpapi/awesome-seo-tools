@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [WordMeasure Meta Description Checker](https://wordmeasure.com/tools/meta-description-checker/) - Free checker for title and meta description length, measured in pixels as well as characters, with a desktop and mobile Google result preview. No sign up.
+
 
 ## Social Media & Open Graph
 
