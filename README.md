@@ -263,6 +263,8 @@ Boost your local presence and connect with audiences in your community.
 
 - [Moz Local](https://moz.com/products/local) - Maximize your online visibility with Moz's powerful local SEO and reputation management tool.
 
+- [Aurelix Google Maps Rank Tracker](https://apify.com/aurelix/google-maps-rank-tracker) - Geo-grid rank tracker for Google Maps: your rank at each point of a 3x3 to 13x13 grid, the top 3 businesses at each point, and the change since the last run. Pay per grid point.
+
 ## SEO Analytics
 
 - [Google Search Console](https://search.google.com/search-console/about) - Search Console tools and reports help you measure your site's Search traffic and performance, fix issues, and make your site shine in Google Search results
