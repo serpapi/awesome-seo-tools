@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [BIRO 404 Visibility Baseline](https://wordpress.org/plugins/biro404-visibility-baseline/) - Free, open-source WordPress plugin. Records HTTP status, redirects, X-Robots-Tag, meta robots, canonical, robots.txt rule and sitemap entry for up to ten key pages, then warns only when one of them gets worse. Read-only, no account.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
