@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [NameIO](https://getnameio.com) - AI visibility (GEO/AEO) and SEO workspace with a hosted OAuth MCP server (`https://app.getnameio.com/mcp`, Official MCP Registry `com.getnameio/nameio`) and 15 MIT-licensed skills for Claude Code, ChatGPT, Codex, and Cursor. Tracks ChatGPT, Gemini, Google AI Overviews, and Perplexity buying funnels alongside Search Console, GA4, crawler readiness, and reviewable page-fix drafts. Includes a zero-login category check and free starter tier.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
