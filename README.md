@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [SitePulse GEO Auditor](https://dreamt-deer-waking-fish.github.io/sitepulse-geo-auditor/) - Open-source, 100% browser-local AI search (GEO/AEO), technical SEO, JSON-LD, OpenGraph, and AI-crawler (`llms.txt` / `robots.txt`) auditor with live X, WeChat, LinkedIn, and Slack card previews plus a 1-click fix generator.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
