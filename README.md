@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [PassGEO & PassGEO MCP](https://github.com/dontmessdesign-hue/passgeo-mcp) - Free open-source Website Launch Pre-Flight MCP server (Cursor/Claude Code) & web scanner ([getpassgeo.com](https://getpassgeo.com)) for AI Search (GEO), 12+ AI crawlers, /llms.txt, Schema.org JSON-LD, and WCAG 2.2 accessibility.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
