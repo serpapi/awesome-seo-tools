@@ -263,6 +263,8 @@ Boost your local presence and connect with audiences in your community.
 
 - [Moz Local](https://moz.com/products/local) - Maximize your online visibility with Moz's powerful local SEO and reputation management tool.
 
+- [Rank By AI](https://rankbyai.live/) - Asks the same buyer questions on ChatGPT, Gemini and Perplexity over time and counts how often a local business is named, with the sources each answer cited. Free plan for one business; MCP server and API for agencies.
+
 ## SEO Analytics
 
 - [Google Search Console](https://search.google.com/search-console/about) - Search Console tools and reports help you measure your site's Search traffic and performance, fix issues, and make your site shine in Google Search results
