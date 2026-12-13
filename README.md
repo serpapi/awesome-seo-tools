@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [YouTube Tools Hub](https://www.youtubetoolshub.com) - 52 free browser-first YouTube SEO tools for tags, titles, thumbnails, transcripts, and 52-country CPM/RPM research (no login required, plus a public remote MCP endpoint).
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
