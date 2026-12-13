@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [PassiveBacklinks](https://passivebacklinks.com) - A backlink outreach agent that finds pages ranking for your keywords, drafts a personal pitch for each page, follows up, and checks each link on the live page.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
