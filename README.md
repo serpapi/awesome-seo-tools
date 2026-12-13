@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AI Crawler Check](https://zhimahang.com/tools/ai-crawler-check/) - Free client-side RFC 9309 robots.txt validator for 14 AI and search crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Bytespider, Googlebot, bingbot, etc.), with rule-line explanations and zero server upload.
+
 
 ## Social Media & Open Graph
 
