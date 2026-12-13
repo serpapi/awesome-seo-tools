@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AI Crawler Diagnostic Tool](https://tools.thecitedbrand.com/ai-crawler-diagnostic-tool/) - Free tool that checks whether GPTBot, ClaudeBot, PerplexityBot and other AI crawlers can access your site, covering robots.txt, WAF/CDN bot protection, JS rendering, structured data, llms.txt and canonicals.
+
 
 ## Social Media & Open Graph
 
