@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AppyGrid Robots.txt Generator](https://www.appygrid.com/robots-txt-generator/) - Free robots.txt builder with presets and one-click AI crawler blocking, plus a tester that checks whether a bot may crawl a URL using Google's matching rules.
+
 
 ## Social Media & Open Graph
 
