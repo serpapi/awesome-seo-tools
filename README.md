@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [Client Audit](https://kelvarionworks.com/client-audit/) - Chrome and Firefox extension that checks a page for SEO and accessibility problems, marks them on a screenshot and exports a PDF report. Checks are free.
+
   
 ## Validator / Checker
 
