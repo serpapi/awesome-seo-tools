@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [isready.ai](https://isready.ai) - Free check of whether ChatGPT, Claude, and Perplexity can read a page from the HTML those crawlers fetch. Run it with `npx isreadyai`.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
