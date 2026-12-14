@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [Backlinks List](https://backlinks-list.com/) - A hand-picked list of sites that can link to yours, with the steps, the price and the link type for each one. Works with AI agents through a free skill and an MCP server.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
