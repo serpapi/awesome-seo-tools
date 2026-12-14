@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [SwipeHarbor](https://swipeharbor.com/brand-ad-lookup) - Free 9-network ad lookup and competitor landing page / redirect-chain inspector across NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble (plus Meta via Brand Lookup and hosted MCP).
+
 Happy optimizing! 🚀
 
 ## Information
