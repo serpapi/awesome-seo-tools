@@ -110,6 +110,8 @@ Uncover high-potential keywords to target and captivate your audience.
 - [AnswerThePublic](https://answerthepublic.com/) - AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.
 
 - [Keywordideas.xyz](https://keywordideas.xyz/) - Get keyword suggestions based on a URL or example keyword from real Google search data.
+
+- [TubeRadar Pro](https://github.com/sonivra-labs/tuberadar-pro) - Standalone Windows desktop YouTube SEO, 18-country autocomplete keyword research, and breakout outlier finder using BYOK YouTube Data API v3.
   
 ## Backlink Analysis
 
