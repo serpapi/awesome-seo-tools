@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Ellisium Bulk Redirect Check](https://ellisium.io/tools/redirect-check) - Free, no-signup check of up to 20 old URLs after a migration: every redirect hop, 404s, 302s, chains, home-page redirects and the wrong target. Results copy as CSV.
+
 
 ## Social Media & Open Graph
 
