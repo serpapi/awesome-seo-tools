@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [LaunchFilter](https://launchfilter.com/) - Audited database of 845+ startup, SaaS, and AI directories with verified Domain Rating, traffic, link attributes, and badge requirements, plus a stateless MCP server (`https://launchfilter.com/mcp`) for AI agent workflows.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
