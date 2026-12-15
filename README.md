@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [0iq AEO Audit](https://github.com/mmweb3/0iq-aeo-audit) - Free, MIT-licensed Claude skill that audits how visible a site is to ChatGPT, Claude, Perplexity and Gemini: AI-bot access, schema, llms.txt, citability and entity signals, scored 0-100 with confidence-labelled fixes. Includes a crypto preset.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
