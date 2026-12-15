@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [CitePeel](https://citepeel.com/) - GEO and AI citation diagnostic tool that inspects raw SSR HTML byte budgets, JSON-LD pricing parity, `/llms.txt` readiness, and AI crawler (`GPTBot`, `ClaudeBot`, `PerplexityBot`) access rules, with companion Chrome/Edge extension and MCP server.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
