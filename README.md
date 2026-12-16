@@ -335,6 +335,10 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [Google Update Calendar](https://seorevive.in/google-update-calendar) - Start and end dates of every confirmed Google update since 2021, taken from Google's Search Status Dashboard.
+
+- [Google Update Matcher](https://seorevive.in/tools/google-update-matcher) - Enter the date your traffic dropped and see which confirmed Google update was rolling out then. Free, no signup.
+
 Happy optimizing! 🚀
 
 ## Information
