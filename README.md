@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [UseAITools B2B GEO & AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) - Free zero-signup interactive B2B calculator modeling generative engine optimization (GEO), AI citation conversion lift, and organic vs. AI search acquisition ROI.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
