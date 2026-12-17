@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [ROC SEO](https://getrocseo.com/) - Chrome and Edge extension with one-click page audits, a site crawler (1,000 pages free) and an AI citation checker.
+
   
 ## Validator / Checker
 
