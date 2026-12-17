@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AI Crawler Access Auditor](https://www.cwa-europe.eu/tools/ai-search/ai-crawler-access-auditor/) - Free check of a site's robots.txt against 15 AI crawlers, showing which are allowed, blocked or have no rule.
+
 
 ## Social Media & Open Graph
 
@@ -334,6 +336,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 - [Pingdom](https://tools.pingdom.com/) - Tests website load time and gives performance analysis.
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
+
+- [Website Text Search](https://www.cwa-europe.eu/tools/seo-content/website-text-search/) - Free search for a word or phrase on a page and up to 5 sub-pages, with snippets.
 
 Happy optimizing! 🚀
 
