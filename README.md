@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [SearchBastion](https://searchbastion.com/en) - SEO, GEO/AEO and traffic-quality platform with 17+ free no-signup web tools (GEO readiness checker, technical SEO audit, llms.txt & AI-bot robots.txt generator, schema generator, content grader) plus bot and click-fraud scoring.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
