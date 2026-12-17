@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Minineo](https://minineo.com) - AI visibility tracking and SEO content platform. Tracks whether ChatGPT, Gemini and Perplexity mention your brand and which competitors they name, audits sites for SEO and AI readiness, and writes and publishes posts to WordPress and Shopify. Free plan and 24 free tools without sign-up.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
