@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Site Health Check](https://seo-audit-skill.pages.dev) - Free website checker that scores SEO, design and passive security with evidence for each check and a P0/P1/P2 fix list; open source (MIT) with a CLI and agent skill ([repo](https://github.com/lalawgwg99/seo-audit-skill)).
+
 
 ## Social Media & Open Graph
 
