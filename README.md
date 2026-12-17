@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [TryToolz](https://trytoolz.com/) - Free browser-based SEO and utility tools, including geo-tagging, calculators, and converters, with no signup.
+
 Happy optimizing! 🚀
 
 ## Information
