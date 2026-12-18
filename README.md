@@ -110,6 +110,8 @@ Uncover high-potential keywords to target and captivate your audience.
 - [AnswerThePublic](https://answerthepublic.com/) - AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.
 
 - [Keywordideas.xyz](https://keywordideas.xyz/) - Get keyword suggestions based on a URL or example keyword from real Google search data.
+
+- [Reach Dog](https://reach.dog/developers/product-keywords-and-buyer-questions-api) - API that returns the search phrases, search volume, cost per click and buyer questions for a product title. Free daily tokens.
   
 ## Backlink Analysis
 
