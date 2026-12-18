@@ -197,7 +197,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
-- [Relevant.ai](https://www.gorelevant.ai) - AI visibility platform. Asks each buyer question many times, in many phrasings, across ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews, and reports a steady visibility score with a confidence range, plus competitor share of voice and cited sources.
+- [Relevant.ai](https://www.gorelevant.ai) - The industry leaderboard for AI answers, and the agent that moves you up it. Asks every prompt many times, in many phrasings, across ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews, reports scores with confidence ranges, and ranks whole industries weekly on RQ (Relevant Quotient).
 
 ## Technical SEO
 
