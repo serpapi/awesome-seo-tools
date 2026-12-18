@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Cookie Rocks Cookie Audit Tool](https://cookierocks.com/scan/) - Free cookie audit: opens a site in a real browser, clicks Accept and Refuse in the cookie banner, and lists the cookies and trackers that still load.
+
 
 ## Social Media & Open Graph
 
