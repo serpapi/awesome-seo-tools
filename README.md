@@ -113,6 +113,8 @@ Uncover high-potential keywords to target and captivate your audience.
   
 ## Backlink Analysis
 
+- [LaunchFilter](https://launchfilter.com) - Curated database of 400+ AI & SaaS launch directories with live DR, traffic, and no-badge backlink filters.
+
 Delve deep into your link profile and discover opportunities for growth and risk mitigation.
 
 - [Majestic](https://majestic.com/) - Find out who links to your website.
