@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [AI Shopping & Search Citation Browser Checker](https://github.com/PastLiiight/ai-shopping-citation-browser-checker) - MIT open-source, zero-upload browser checker auditing `robots.txt` AI crawlers (`GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`), no-JS HTML visibility, Product/Offer/Shipping/Return JSON-LD, and Shopify `/api/mcp` policy readiness.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
