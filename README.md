@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [Qiayan Meta Tag and Open Graph Generator](https://tools.qiayanai.com/tools/meta-tag-generator/) - Free browser-based generator for page title, meta description, canonical link, and Open Graph tags.
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
