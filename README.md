@@ -318,9 +318,9 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
-- [AI Bot Access Check](https://www.gorelevant.ai/geo-tools/ai-bot-access-check) - Free check of whether GPTBot, ClaudeBot, PerplexityBot and other AI crawlers can reach a page, through robots.txt and the live server response.
+- [Relevant.ai AI Bot Access Check](https://www.gorelevant.ai/geo-tools/ai-bot-access-check) - Free check of whether GPTBot, ClaudeBot, PerplexityBot and other AI crawlers can reach a page, through robots.txt and the live server response.
 
-- [Schema Validator](https://www.gorelevant.ai/geo-tools/schema-validator) - Free validator for JSON-LD, microdata and RDFa: parse errors, missing properties, and what AI engines can read from a page.
+- [Relevant.ai Schema Validator](https://www.gorelevant.ai/geo-tools/schema-validator) - Free validator for JSON-LD, microdata and RDFa: parse errors, missing properties, and what AI engines can read from a page.
 
 ## Social Media & Open Graph
 
