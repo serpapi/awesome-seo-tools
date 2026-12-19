@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [BoringRank](https://boringrank.com/) - White-hat backlink directory engine (2,077 audited directories), automated logged-out HTML backlink & retention verifier (1/7/14/30d), and AI SEO Agent with an open-source 9-layer audit CLI.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
