@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Sitemap Finder](https://staleaway.com/tools/sitemap-finder) - Free lookup that reads a site's robots.txt Sitemap lines and checks common addresses (/sitemap.xml, /sitemap_index.xml, /wp-sitemap.xml). No sign-up.
+
 
 ## Social Media & Open Graph
 
