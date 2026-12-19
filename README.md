@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [Pinloud Broken Link Checker](https://chromewebstore.google.com/detail/pegcjkcmkcgfchblokpcnaeoboldefep) - Checks every link on the open page or a whole site from the side panel: 404s, redirects with their final URL, and #anchors that point to a missing section.
+
   
 ## Validator / Checker
 
