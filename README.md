@@ -196,8 +196,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
-
-- [ZeusAI AI-Readiness & /llms.txt Suite](https://zeusai.pro/tools/ai-readiness-audit) - Free 12-point GEO/AI visibility & security audit (`/llms.txt`, AI crawler `robots.txt`, Schema.org JSON-LD, HSTS/CSP), instant `/llms.txt` generator, 73+ site Global AI-Readiness World Index, zero-install CLI (`curl -sL https://zeusai.pro/cli | node - domain.com`), and 27 live remote MCP tools.
+- [ZeusAI AI-Readiness & /llms.txt Suite](https://zeusai.pro/tools/ai-readiness-audit) - Free 12-point GEO/AI visibility & security audit (`/llms.txt`, AI-crawler `robots.txt`, Schema.org JSON-LD, HSTS/CSP) with instant `/llms.txt` generator and zero-install CLI.
 
 ## Technical SEO
 
