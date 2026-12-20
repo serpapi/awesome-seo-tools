@@ -173,6 +173,8 @@ Fine-tune your content to resonate with search algorithms and your audience alik
  
 - [FirstSearch](https://firstsearch.ai/) - Done-for-you SEO articles for your website — 30 finished posts/month delivered to your CMS via webhook ($99).
 
+- [Glittr](https://glittr.nl/) - Dutch SEO, GEO, and AEO platform with weekly checked blog posts, AI visibility tracking across ChatGPT, Claude, Perplexity, and Gemini, and a free public read-only MCP checker (https://zichtbaar.glittr.nl/mcp).
+
 ## Rank Tracking
 
 Monitor your website's position in search results and gauge your SEO strategies' effectiveness.
