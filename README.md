@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [AllSites](https://allsites.app/) - Multi-site Google Search Console dashboard combining search performance, weekly index checks, first-party visitors, uptime, and revenue alerts (free for 1 site).
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
