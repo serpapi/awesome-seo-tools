@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Power SEO](https://ccbd.dev/products/power-seo-open-source-seo-toolkit-for-javascript) - Open-source (MIT) TypeScript SEO toolkit for React, Next.js, Remix and Node.js: meta tags, JSON-LD builders, sitemaps, redirects, content scoring and programmatic page/site audits. [GitHub](https://github.com/CyberCraftBD/power-seo)
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
