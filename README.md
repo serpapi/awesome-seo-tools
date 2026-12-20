@@ -188,6 +188,7 @@ Monitor your website's position in search results and gauge your SEO strategies'
 - [DAXRM](https://www.daxrm.com/integrations/rank-tracker/) - Real-time SEO keyword rank tracking with multiple locations and devices
 
 - [That's Rank!](https://www.thatisrank.com/) - That's Rank! helps you know and track instantly where your website ranks on Google for every keyword.
+- [FlashIP](https://www.flaship.com/) - Global residential, datacenter and mobile proxy network for local SERP tracking, rank monitoring and geo-targeted SEO data collection across 195+ countries.
 
 - Other "All in one SEO tools" offer this feature as well.
 
