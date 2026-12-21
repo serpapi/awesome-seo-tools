@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Goose Tools](https://goosetools.app/check/) - Grow traffic from ChatGPT, Claude, Perplexity and Google. Goose Tools finds the hidden blockers that keep your site out of AI chats and search, and gives the exact fix for your stack. Run it on the web, in the terminal or from your AI agent over MCP.
+
 
 ## Social Media & Open Graph
 
