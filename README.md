@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Citelyn](https://citelyn.com) - AI search visibility and GEO platform. Tracks brand mentions and citations across ChatGPT, Google AI Mode, Gemini, and Perplexity, analyzes why cited competitors win, drafts fact-checked pages, and measures citation and Search Console lift. Includes a free no-signup AI visibility checker, live demo, CLI, and remote MCP server.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
