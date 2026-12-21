@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [AI Search Visibility Benchmarks & Schema Tools](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) - Open CC-BY-4.0 local AI search visibility benchmark suite (580+ CMS NPI healthcare and beauty clinics audited across ChatGPT & Gemini, archived via Zenodo DOI) with free no-login JSON-LD schema generators and revenue-leak calculators.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
