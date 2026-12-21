@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [searchVIU Search & AI Updates](https://www.searchviu.com/en/search-ai-updates/) - Open, sourced timeline of Google, Bing and AI-search updates since 2003, as JSON and CSV feeds and a free MCP server, to check whether an update explains a traffic drop.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
