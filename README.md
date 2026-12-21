@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [OGCraft](https://ogcraft-46a.pages.dev/) - Browser-local Open Graph image studio with live 6-platform unfurl previews (X, LinkedIn, Slack, Discord, Facebook, iMessage), copy-ready Next.js/Astro/HTML meta tags, and batch CSV-to-ZIP export. Free tier available.
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
