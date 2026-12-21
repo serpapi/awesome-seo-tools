@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Meta Title and Description Checker](https://seoexplorerhub.com/tools/meta-title-checker/) - Free browser-based checker that scores title tags and meta descriptions for pixel width, keyword use and duplicates, with a bulk mode.
+
 
 ## Social Media & Open Graph
 
