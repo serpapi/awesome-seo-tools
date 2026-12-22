@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [aeo-audit-lite](https://github.com/JIMyungSik/aeo-audit-lite) - Zero-dependency Python 3.9+ CLI (MIT) for auditing 13 technical SEO and AI-search readiness signals, including RFC 9309 `robots.txt` AI-crawler access (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`), SPA-safe `llms.txt` detection, JSON-LD `@graph`, XML sitemaps, and terminal/JSON/Markdown reports.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
