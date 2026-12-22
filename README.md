@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+ - [youtube-broken-link-checker](https://github.com/Timkovova/youtube-broken-link-checker) - Lightweight Python CLI to scan YouTube video descriptions for dead 404/410 affiliate links and redirect chains.
+
 
 ## Social Media & Open Graph
 
