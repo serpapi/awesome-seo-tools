@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [BacklinkCamp AI-Readiness Auditor](https://www.backlinkcamp.com/calculators/ai-readiness-auditor) - Free, no-login live diagnostic suite (20 technical SEO, AEO, and GEO auditors) checking raw-HTML readability, RFC 9309 AI crawler rules, `/llms.txt` link rot, JSON-LD schema, and hreflang, backed by open 120-domain benchmarks.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
