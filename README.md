@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [Search Console Insights MCP](https://github.com/akashmuni/search-console-insights-mcp) - Free, open-source MCP server for asking AI assistants about Google Search Console data: falling pages, competing pages and AI Overviews visibility. Read-only.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
