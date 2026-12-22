@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Content Decay Checker](https://recovertraffic.com/tools/content-decay-checker) - Free tool that reads a Search Console export in your browser and lists the pages losing clicks, with the likely type of loss.
+
 
 ## Social Media & Open Graph
 
