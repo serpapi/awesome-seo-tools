@@ -206,6 +206,8 @@ Ensure your website's foundation is solid for search engines and user experience
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - monitor site presence in Bing Search results. It has additional features like keyword research and recommendations for technical SEO.
 
 - [Yandex Webmaster](https://webmaster.yandex.com/) - monitor a site’s presence in Yandex Search results. It includes features such as indexing status, crawl statistics, search query analytics, and recommendations for improving technical SEO.
+
+- [MultiLipi Free SEO & AI/GEO Tools](https://multilipi.com/tools) - Suite of 10+ free tools for technical SEO audits, Schema.org markup, hreflang checks, robots.txt, sitemaps, canonical tags, and llms.txt generation.
  
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/#spider-features) - SEO Spider is a website crawler that helps you improve onsite SEO by auditing for common SEO issues.
 
