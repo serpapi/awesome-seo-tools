@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Broadcastwell](https://app.broadcastwell.com/why-broadcastwell) - AI visibility software for companies. Asks ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode the questions your buyers ask, keeps every answer, and writes the page for each question that leaves you out. $49, $199 or $790 a month.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
