@@ -219,6 +219,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [BROWSEO](https://www.browseo.net) - See your site through the eyes of a search engine. BROWSEO gives you the type of x-ray vision that search engines have.
 
+- [Kinetix ScholarlyArticle Schema Generator](https://kinetix.software/tools/scholarly-article-schema) - Free browser tool that generates ScholarlyArticle JSON-LD and matching Google Scholar citation_* meta tags from paper metadata or a DOI.
+
 - [linkok.com](https://linkok.com) - A modern broken link checker.
 
 - [PressProxy](https://pressproxy.io/) - No-code tool to serve blog.domain.tld on domain.tld/blog using Cloudflare Workers.
