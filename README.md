@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [AI Crawler Checker](https://mohitgoyal.in/tools/ai-crawler-checker) - Checks whether robots.txt lets 14 AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others) fetch your site, and whether llms.txt is served. Free, no sign-up.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
@@ -316,6 +318,14 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [robots.txt Tester](https://mohitgoyal.in/tools/robots-txt-tester) - Fetches a site's live robots.txt and shows whether a URL is allowed for Googlebot, Bingbot and AI crawlers, with the rule that decides it. Free, no sign-up.
+
+- [Sitemap Checker](https://mohitgoyal.in/tools/sitemap-checker) - Validates an XML sitemap or sitemap index and samples the listed pages for 404s, redirects, noindex tags and canonical mismatches. Free, no sign-up.
+
+- [Redirect Checker](https://mohitgoyal.in/tools/redirect-checker) - Follows a URL through up to 10 redirects and flags chains, loops and temporary redirects. Free, no sign-up.
+
+- [Broken Link Checker by Mohit Goyal](https://mohitgoyal.in/tools/broken-link-checker) - Tests every link on a page (up to 150) and lists broken links, redirects and links it couldn't verify, with CSV export. Free, no sign-up.
+
 
 ## Social Media & Open Graph
 
@@ -324,6 +334,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 - [ShotOG](https://github.com/nicepkg/shotog) - Open source, edge-native OG image generation API (~50ms) to boost social media click-through rates and improve content visibility.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
+
+- [Social Preview Checker](https://mohitgoyal.in/tools/social-preview-checker) - Reads a page's Open Graph and Twitter Card tags and previews the link card on Facebook, LinkedIn, X and WhatsApp. Free, no sign-up.
 
 ## Miscellaneous Tools
 
