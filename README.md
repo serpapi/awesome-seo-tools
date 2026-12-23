@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Plainprobe SEO Audit & Broken Link Checker](https://apify.com/plainprobe/website-seo-ai-readiness-audit) - Checks up to 1,000 URLs per run and returns HTTP status, broken/ok verdict, redirect chain and final URL as JSON. Also audits pages for technical SEO. Runs on Apify.
+
 
 ## Social Media & Open Graph
 
