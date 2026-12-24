@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [Website Stack Detector](https://vuetelemetry.com/articles/what-is-a-website-built-with) - Free check that reads a page's public HTML and HTTP headers to identify its CMS, JavaScript framework (Vue, Nuxt, Next.js, React), CDN and server, useful for competitor research and for spotting client-rendered sites.
+
 Happy optimizing! 🚀
 
 ## Information
