@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Notra](https://www.usenotra.com) - Tracks how ChatGPT, Claude, Gemini and other AI engines mention and cite your brand and competitors, shows AI crawler and referral traffic, and drafts content for the gaps. Has an MCP server and API.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
