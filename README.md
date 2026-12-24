@@ -268,6 +268,7 @@ Boost your local presence and connect with audiences in your community.
 - [Google Search Console](https://search.google.com/search-console/about) - Search Console tools and reports help you measure your site's Search traffic and performance, fix issues, and make your site shine in Google Search results
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
+- [SameQuery](https://samequery.com/) - Reads Google Search Console, lists the pages to fix first, finds pages competing for one search and compares clicks before and after an edit. Has an MCP server for AI assistants.
 
 ## SEO Browser Extensions
 
