@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [AskSERP](https://askserp.com/) - Hosted MCP server that lets an AI assistant read your Google Search Console, Google Analytics and Bing Webmaster data. Read-only; 15 free lookups, then $99 once.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
