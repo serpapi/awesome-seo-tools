@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Verpeak](https://verpeak.com) - AI search visibility, 42-crawler readiness, and AI shopping price-drift tracker across 10 AI engines and 44 locales. Includes 9 free no-login browser tools (AI bots checker, `/llms.txt` builder, `/pricing.md` validator, JSON-LD checker), CC BY 4.0 benchmark datasets, and a 6-tool read-only remote MCP server.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
