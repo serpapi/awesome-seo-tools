@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [LocaFact Offline 301 Redirect Map Auditor](https://locafact-redirect-audit.pages.dev/) - Free browser-local static checker that cross-checks your old-URL, new-URL and manual-review lists before a site migration; no login, no backend and no live crawling, with safe and manual-review CSV export.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
@@ -324,6 +326,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 - [ShotOG](https://github.com/nicepkg/shotog) - Open source, edge-native OG image generation API (~50ms) to boost social media click-through rates and improve content visibility.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
+
+- [LocaFact OpenGraph & Social Card Audit](https://locafact-og-audit.pages.dev/) - Free client-side tool that previews how five platforms crop your Open Graph and Twitter/X card, audits tag completeness and the 80% x 70% text safe area, and exports XML-escaped starter SVG templates.
 
 ## Miscellaneous Tools
 
