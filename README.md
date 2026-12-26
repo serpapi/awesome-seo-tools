@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Hookscore Security Check](https://hookscore.io/security-audit) - Free passive check of a site's HTTPS redirect, TLS, security headers, cookie flags and SPF/DMARC records. Score and findings are free; fixes beyond the first are in a paid report. Not a penetration test.
+
 
 ## Social Media & Open Graph
 
