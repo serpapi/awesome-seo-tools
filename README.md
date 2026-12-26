@@ -110,7 +110,10 @@ Uncover high-potential keywords to target and captivate your audience.
 - [AnswerThePublic](https://answerthepublic.com/) - AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.
 
 - [Keywordideas.xyz](https://keywordideas.xyz/) - Get keyword suggestions based on a URL or example keyword from real Google search data.
-  
+
+- [Top10Gap](https://top10gap.com) - Audits the YouTube Top-10 for commercial buyer-intent keywords and scores stale or weak-authority ranking videos with a Hijack Score.
+
+
 ## Backlink Analysis
 
 Delve deep into your link profile and discover opportunities for growth and risk mitigation.
