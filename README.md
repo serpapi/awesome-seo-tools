@@ -197,6 +197,12 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [RankCLI](https://rankcli.dev) - Open-source SEO and AI-search audit CLI, GitHub Action and MCP server. Runs 280+ checks on a URL or a local build, including whether AI search crawlers get blocked at the CDN.
+
+- [RankCLI AI Crawler Access Checker](https://rankcli.dev/tools/ai-crawler-access) - Fetches a page as Googlebot, OAI-SearchBot, Claude-SearchBot, PerplexityBot and GPTBot and shows which ones get a 403 while a browser gets 200. Free, no sign-up.
+
+- [RankCLI llms.txt Checker](https://rankcli.dev/tools/llms-txt-checker) - Checks whether /llms.txt and /llms-full.txt exist and are real Markdown rather than an app shell. Free, no sign-up.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
@@ -316,6 +322,12 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [RankCLI robots.txt AI Crawler Checker](https://rankcli.dev/tools/robots-txt-ai-crawlers) - Reads robots.txt as each crawler does and lists which AI search, user-triggered and training crawlers are disallowed. Free, no sign-up.
+
+- [RankCLI Structured Data Checker](https://rankcli.dev/tools/structured-data-checker) - Finds JSON-LD, microdata and RDFa on a page and reports missing required properties per type. Free, no sign-up.
+
+- [RankCLI Meta Tag Analyzer](https://rankcli.dev/tools/meta-tag-analyzer) - Reads title (with pixel width), description, canonical, robots and lang from the server HTML and flags missing, long or duplicated tags. Free, no sign-up.
+
 
 ## Social Media & Open Graph
 
@@ -324,6 +336,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 - [ShotOG](https://github.com/nicepkg/shotog) - Open source, edge-native OG image generation API (~50ms) to boost social media click-through rates and improve content visibility.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
+
+- [RankCLI Open Graph Checker](https://rankcli.dev/tools/og-image-preview) - Checks og: and twitter: tags and fetches og:image to confirm it loads at 1200x630. Free, no sign-up.
 
 ## Miscellaneous Tools
 
