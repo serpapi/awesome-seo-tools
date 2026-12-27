@@ -325,6 +325,8 @@ Tools for optimizing how your content appears when shared on social platforms.
 
 - [ogimg.xyz](https://ogimg.xyz/) - API for generating Open Graph images programmatically. 10 templates, custom branding, URL auto-fetch mode. Free tier available.
 
+- [shipcard](https://github.com/otterolie/shipcard) - Open source CLI that previews how links look on 11 platforms, checks Open Graph tags, images, robots.txt and structured data, and suggests a fix for each problem. Also available as a [free online checker](https://shipcard.blendlines.com).
+
 ## Miscellaneous Tools
 
 Explore a diverse range of tools for those niche tasks and unique SEO challenges.
