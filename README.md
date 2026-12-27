@@ -316,6 +316,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Broken Link Checker & SEO Site Audit](https://apify.com/lings.york/site-audit-broken-links-metadata-sitemap) - Audits a website you own or are authorized to check for broken links, page metadata, and sitemap issues. No-code on Apify, pay per page audited ($0.002/page + $0.00005 actor start).
 
 ## Social Media & Open Graph
 
