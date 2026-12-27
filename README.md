@@ -110,7 +110,7 @@ Uncover high-potential keywords to target and captivate your audience.
 - [AnswerThePublic](https://answerthepublic.com/) - AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.
 
 - [Keywordideas.xyz](https://keywordideas.xyz/) - Get keyword suggestions based on a URL or example keyword from real Google search data.
-  
+  - [Amazon Listing Suppression Guard](https://github.com/VelvetJourneys/amazon-listing-suppression-guard) - Free MIT browser-local Amazon 249-byte UTF-8 EU backend keyword linter, 75-char title splitter, and main-image pixel audit (zero uploads).
 ## Backlink Analysis
 
 Delve deep into your link profile and discover opportunities for growth and risk mitigation.
