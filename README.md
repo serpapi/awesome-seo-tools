@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [URL Migration Mapper](https://foqira.com/tools/url-migration-mapper/) - Free browser-based tool that matches old and new URLs and exports a 301 redirect map for site migrations.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
