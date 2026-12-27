@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [GEO Citation X-Ray](https://maoxunxing.com/ai/geo-health-check/) - Free live AI search citation auditor and hosted Remote MCP server (`io.github.XingMXTeam/geo-citation-xray-mcp`) for Shopify stores and SaaS sites. Runs live Perplexity buyer prompts to expose winning competitors and cited Reddit/review URLs, tests 4 AI search bot UAs, and generates drop-in Schema/Liquid/outreach fixes. [Open-source MCP & 28-brand benchmark](https://github.com/XingMXTeam/geo-citation-xray-mcp).
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
