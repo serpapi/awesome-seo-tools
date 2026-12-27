@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AgencyX Structured Data Checker](https://agencyx.dev/tools/structured-data-checker) - Lists the JSON-LD and microdata on a page and flags missing required and recommended properties for 11 schema types.
+
 
 ## Social Media & Open Graph
 
