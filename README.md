@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [BestAffiliatePrograms.cc Competitor-Mention Finder](https://bestaffiliateprograms.cc/tools/competitor-mentions) - Find comparison articles, review blogs, and AI-cited roundups that mention your competitors and leave your product out, each with a verified public contact and outreach draft (first 3 free, no account; also available via keyless remote MCP `find_publishers`).
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
