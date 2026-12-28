@@ -310,11 +310,13 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [Broken Link Checker](https://www.brokenlinkcheck.com/) - Detects and reports broken links on websites.
 
-- [Robots.txt Checker](https://support.google.com/webmasters/answer/6062598?hl=en) - Checks robots.txt files for errors.
+- [Search Console robots.txt report](https://support.google.com/webmasters/answer/6062598?hl=en) - Shows which robots.txt files Google found for your site, when they were last crawled, and any warnings or errors.
 
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+
+- [The Visibility Bureau robots.txt checker](https://thevisibilitybureau.com/tools/robots-checker/) - Free checker that shows when a crawler you named in robots.txt can reach paths you block for every other bot.
 
 
 ## Social Media & Open Graph
