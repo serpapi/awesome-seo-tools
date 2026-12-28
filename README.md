@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) - Zero-dependency MIT Cloudflare Pages Functions middleware and static generator for `Accept: text/markdown` negotiation, `X-Markdown-Tokens`, `/llms.txt`, `/llms-full.txt`, and RFC 9727 `/.well-known/api-catalog` discovery.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
