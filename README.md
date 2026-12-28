@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [SchemaPeek](https://chromewebstore.google.com/detail/schemapeek-free-seo-audit/oajembmgegfkcnidgobkhdaiddcbggmb) - Free, no-login Chrome side-panel extension for on-page SEO audits (headings, meta/SERP preview, broken link checker separating blocked vs 404s, JSON-LD/microdata schema, hreflang, redirects, robots.txt, and CSV/Markdown/JSON export).
+
   
 ## Validator / Checker
 
