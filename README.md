@@ -316,7 +316,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
-- [FeedVisualGuard](https://feedvisual.app.mintapis.com) - Checks product images and Google Shopping feeds against Google Merchant Center image rules (size, promotional text, watermarks, cropping, title mismatch). Free check without login.
+- [FeedVisualGuard](https://feedvisualguard.decisionmodels.io) - Checks product images and Google Shopping feeds against Google Merchant Center image rules (size, promotional text, watermarks, cropping, title mismatch). Free check without login.
 
 
 ## Social Media & Open Graph
