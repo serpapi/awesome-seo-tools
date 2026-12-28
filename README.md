@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) - Open-source (MIT) Cloudflare Workers edge anti-scraping and fake-bot defense engineered for zero SEO, AI SEO (GEO/AEO), and Agentic SEO impact. Preserves a 0ms fast-path for verified search crawlers, AI platform bots (OpenAI, Anthropic, Perplexity, Google AI, Apple, Meta AI), Google PageSpeed Insights, and public discovery manifests (`/robots.txt`, `/sitemap*.xml`, `/llms.txt`, `/.well-known/*`) while blocking spoofed bots and scrapers at 0ms.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
