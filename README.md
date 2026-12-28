@@ -195,6 +195,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across AI tools. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
+- [RankInPublic](https://rankinpublic.xyz) - Startup & SaaS launch directory (DR 55) with a zero-auth remote MCP server (`https://rankinpublic.xyz/api/mcp`) and keyless Agent API (`POST /api/agent/submit`, `/llms.txt`) for instant listing and free dofollow backlinks.
+
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
 ## Technical SEO
