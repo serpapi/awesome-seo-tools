@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Nexez Scan](https://nexez.ai/scan) - Free, no-signup scan that scores a business website out of 100 on AI crawler access, readable services and prices, booking or contact options, and trust information.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
