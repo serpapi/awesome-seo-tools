@@ -127,6 +127,8 @@ Delve deep into your link profile and discover opportunities for growth and risk
 
 - [BacklinkScan](https://backlinkscan.com/) - Backlink Checker. Simple. Powerful.
 
+- [OpenPageScore](https://openpagescore.com/) - Free domain authority, referring domains and link gap checker built on the open Common Crawl web graph. No sign-up.
+
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
