@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [TeardownDesk AI Visibility Checker](https://audit.windtask.com/ai-visibility) - Free instant scanner checking whether AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`) are allowed in `robots.txt`, plus `llms.txt`, schema.org JSON-LD, and Open Graph readiness. Also includes a free companion remote MCP server (`https://mcp.windtask.com/mcp`) for technical SEO, email deliverability, and Shopify CRO checks.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
