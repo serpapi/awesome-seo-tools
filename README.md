@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [Solid SEO Tools](https://solidseotools.com/?utm_source=awesome-seo-tools&utm_medium=directory&utm_campaign=listings) - Discover SEO and growth tools on a bid-to-rank leaderboard, or browse, vote and submit tools for free in the open directory.
+
 Happy optimizing! 🚀
 
 ## Information
