@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Click Tool Suite](https://clicktoolsuite.com/site-audit) - Free site audit that needs no account. Checks titles, headings, schema, images, links and indexing tags, and gives a fix for each problem. Also works inside Claude and other AI apps through a remote MCP server.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
