@@ -251,6 +251,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [FastestRank](https://www.fastestrank.com/) - Hosted SEO MCP server, CLI, and VS Code/Open VSX extension for site audits, keyword research, Search Console data, and AI search visibility.
 
+- [brokenseo.dev](https://github.com/fastestrank/brokenseo.dev) - Open-source intentionally broken technical SEO sandbox and web crawler benchmark suite.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
