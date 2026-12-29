@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Agent Parts Directory Backlink Checker](https://agentparts.dev/data/backlink-checker/) - Checks saved HTML for links to a domain, shows nofollow, sponsored and ugc tags, and flags page-wide robots rules. Runs locally in the browser.
+
 
 ## Social Media & Open Graph
 
