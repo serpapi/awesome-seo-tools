@@ -249,6 +249,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [IndexRadar](https://radar.nghqqa.cn/) - Open-source, self-hosted multi-site SEO & GEO (AI Search) observatory with 14-point audits (`llms.txt`, JSON-LD, `robots.txt`), incremental Nginx AI/search bot radar, GSC & Bing Webmaster analytics, and IndexNow/Baidu push.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
