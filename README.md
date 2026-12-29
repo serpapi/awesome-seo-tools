@@ -85,6 +85,8 @@ From keyword research to link analysis, these tools are the Swiss army knives of
 - [SearchAtlas](https://searchatlas.com/) - AI-powered SEO platform with an [MCP server](https://github.com/Search-Atlas-Group/searchatlas-mcp-server) that exposes 16 tools for 
   keyword research, site auditing, content optimization, backlink analysis, PPC management, and LLM brand visibility monitoring directly inside AI assistants.
 
+- [Ameer Muavia SEO Tools](https://ameermuavia.net/seo-tools) - 100 free tools for keywords, content, technical SEO, schema and reporting. No account needed, and most run entirely in the browser.
+
 ## Keyword Research
 
 Uncover high-potential keywords to target and captivate your audience.
