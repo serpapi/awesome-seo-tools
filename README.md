@@ -269,6 +269,8 @@ Boost your local presence and connect with audiences in your community.
  
 - [SEO Gets](https://seogets.com/) - Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.
 
+- [Searchlight](https://searchlight.ajmalaksar.com/) - Free, open-source [MCP server](https://github.com/ajmalaksar25/searchlight) for Claude. Reads Search Console and Analytics, crawls a site for problems, and writes client reports. Runs on your own computer.
+
 ## SEO Browser Extensions
 
 Equip your browser with tools for quick and efficient SEO insights on the go.
