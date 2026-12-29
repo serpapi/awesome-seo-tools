@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [PatchCrawl Indexing Quick Check](https://patchcrawl.withgrokbot.workers.dev/quick-check) - Free online checker for one public URL's HTTP status and redirects, robots.txt rules for Googlebot, noindex directives, canonical tag, XML sitemap, title and meta description. No signup required.
+
 
 ## Social Media & Open Graph
 
