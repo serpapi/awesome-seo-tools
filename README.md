@@ -315,6 +315,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+- [gsa-site-check](https://github.com/arvind-GH-Sovor/gsa-local-site-auditor) - Python CLI that checks a page for H1, meta description, JSON-LD schema, canonical tag, response time, and optional llms.txt, with JSON or Markdown output.
 
 
 ## Social Media & Open Graph
