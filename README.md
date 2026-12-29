@@ -305,7 +305,9 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
-  
+
+- [PixelPing](https://github.com/ThetisEliza/pixelping-extension) - Open-source browser side-panel extension to inspect ad landing page 301/302 redirects, dropped UTM/GCLID/FBCLID/TTCLID params, and 9 ad & analytics pixels locally.
+
 ## Validator / Checker
 
 - [Broken Link Checker](https://www.brokenlinkcheck.com/) - Detects and reports broken links on websites.
