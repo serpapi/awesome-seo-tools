@@ -223,6 +223,8 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [PressProxy](https://pressproxy.io/) - No-code tool to serve blog.domain.tld on domain.tld/blog using Cloudflare Workers.
 
+- [Field Lab SEO & GEO MCP](https://fieldlabskills.com/mcp/) - Open-source MIT MCP server (`@fieldlab/seo-mcp`) and free browser tools for RFC 9309 AI crawler `robots.txt` checks, `/llms.txt` validation, and technical SEO audits.
+
 - [Wizardstool](https://wizardstool.com/) - A tool to check broken links.
 
 - [SEOnaut](https://seonaut.org) - Open source technical SEO auditing tool.
