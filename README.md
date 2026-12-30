@@ -139,6 +139,8 @@ Fine-tune your content to resonate with search algorithms and your audience alik
 
 - [NeuronWriter](https://neuronwriter.com/) - Optimize your website content so Google adores it.
 
+- [Postbing](https://www.postbing.com/) - Done-for-you auto-blogging and programmatic SEO platform that plans, writes, and publishes SEO articles to WordPress, Shopify, Webflow, and Git-based sites.
+
 - [ContentSwift](https://github.com/hilmanski/contentswift) - An open source content research/optimization tool for SEO.
 
 - [Market Muse](https://www.marketmuse.com/) - Our AI analyzes your entire website to give you personalized, objective insights so you can confidently plan better and faster.
