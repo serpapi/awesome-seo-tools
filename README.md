@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Cyberbard](https://cyberbard.dev) - White-label GEO reports for SEO agencies. Tests real buyer questions in ChatGPT and Google AI, shows which brands get recommended instead of a site, and gives a fix plan with code tailored to the domain. 3 free reports, then pay-as-you-go credits.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
