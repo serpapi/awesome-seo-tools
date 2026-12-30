@@ -305,6 +305,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [SEO Sidebar](https://chromewebstore.google.com/detail/seo-sidebar/gmmiickdcmghfpliaiefhjafccapgmpp) - A browser extension that displays real-time on-page SEO data in a persistent side panel, with one-click export to text reports.
 
+- [AI Visibility Auditor](https://sunilpratapsingh.com/engineering/products/ai-visibility-auditor) - Scores the page you are on for AI search visibility, covering AI crawler access in robots.txt, schema, content structure and trust signals, and suggests fixes. Free, no account.
+
   
 ## Validator / Checker
 
