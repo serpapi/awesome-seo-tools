@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [DMCA AI Google DMCA Checker](https://dmcaai.com/en/check-dmca/) - Free no-login tool to check whether URLs have been de-indexed from Google Search due to DMCA copyright notices and look up matching Lumen Database records.
+
 
 ## Social Media & Open Graph
 
