@@ -335,6 +335,8 @@ Explore a diverse range of tools for those niche tasks and unique SEO challenges
 
 - [DebugBear](https://www.debugbear.com/test/website-speed) - Runs a page speed analysis and reports Google CrUX data
 
+- [WareRushAI](https://warerushai.com) - AI-powered e-commerce catalog and feed optimization for Google Merchant Center (GMC), Árukereső, Heureka, and Idealo with automated pricing rules and structured product data.
+
 Happy optimizing! 🚀
 
 ## Information
