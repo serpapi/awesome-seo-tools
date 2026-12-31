@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [Gainwide](https://gainwide.com) - Free login-free 4-dimension AI crawler readability checker (robots.txt, Cloudflare WAF/403/402, raw HTML vs JS, JSON-LD), ChatGPT/Perplexity/Gemini GEO visibility check, and 5 free client-side tools (llms.txt, AI robots.txt, JSON-LD & GEO prompt generators).
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
