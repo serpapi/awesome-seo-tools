@@ -197,6 +197,8 @@ Monitor your website's position in search results and gauge your SEO strategies'
 
 - [LLM Optimizer](https://llmopt.metavert.io) - AI brand visibility tool (like SEO for LLMs, or GEO). Measures composite AI Visibility Scores with per-dimension analysis (YouTube, Reddit, search, LLM knowledge testing) and prioritized optimization recommendations. MCP-native access via Claude and other AI assistants.
 
+- [SEO Audit & AI Search Readiness Checker](https://codsense.dev/apify/seo-audit-ai-search-readiness-checker/) - Scores pages 0-100 for on-page SEO and for AI search readiness: blocked AI crawlers in robots.txt, llms.txt, structured data, canonicals and noindex, with a plain-English fix list. Open source.
+
 ## Technical SEO
 
 Ensure your website's foundation is solid for search engines and user experience.
@@ -315,6 +317,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+
+- [Bulk URL Status & Redirect Checker](https://codsense.dev/apify/bulk-url-status-redirect-checker/) - Checks thousands of URLs at once: first status code, every redirect hop, final URL, 404s, loops and SSL errors in one CSV or Excel table. Open source, pay per use with a free monthly credit.
 
 
 ## Social Media & Open Graph
