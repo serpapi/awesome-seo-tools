@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [Free Sitemap Checker](https://sitemap.stunlist.com/) - Finds a site's XML sitemap and checks sitemap URLs for 404 errors, redirects, noindex tags, robots.txt blocks, and canonical problems.
+
 
 ## Social Media & Open Graph
 
