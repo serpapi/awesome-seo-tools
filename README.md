@@ -249,6 +249,10 @@ Ensure your website's foundation is solid for search engines and user experience
 
 - [squirrelscan](https://squirrelscan.com/) - Website QA tool for developers and coding agents. Crawls your site and runs 260+ rules across SEO, performance, security, accessibility, and agent experience, then hands your coding agent the exact fixes. Runs from the CLI, inside coding agents, in the cloud, or over MCP. Local audits are free.
 
+- [Sitemap URL Extractor](https://apify.com/umarakhmedov/sitemap-url-extractor) - Extracts unique URLs and lastmod dates from a website's XML sitemaps, including nested sitemap indexes.
+
+- [SEO Metadata Extractor](https://apify.com/umarakhmedov/seo-metadata-extractor) - Extracts titles, meta descriptions, canonical URLs, status codes and redirects from a list of web pages.
+
 ## Local SEO
 
 Boost your local presence and connect with audiences in your community.
