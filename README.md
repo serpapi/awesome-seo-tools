@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [AI Bot Checker](https://agentscanbuy.com/ai-bot-checker/) - Shows which AI crawlers and assistants a website lets in, and which it keeps out.
+
 
 ## Social Media & Open Graph
 
